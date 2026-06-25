@@ -1,0 +1,42 @@
+# Build output
+build/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+
+# Qt auto-generated (do not commit)
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.qm
+
+# Ninja
+build.ninja
+.ninja_deps
+.ninja_log
+rules.ninja
+
+# Qt Creator
+*.user
+CMakeLists.txt.user
+.qtc_clangd/
+
+# Autogen
+AutogenInfo.json
+AutogenUsed.txt
+ParseCache.txt
+TargetDirectories.txt
+
+# Dependency files
+*.d
+*.bin
+*.log
