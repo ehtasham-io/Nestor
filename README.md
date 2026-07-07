@@ -244,7 +244,7 @@ Or open the folder in **Qt Creator** → Configure → Run.
 ## Course Context
 
 Built for the *Data Structures & Algorithms* course at  
-**University of Engineering & Technology (UET) Lahore** — Narowal Campus, 2025.
+**University of Engineering & Technology (UET) Lahore**, 2025.
 
 ---
 
